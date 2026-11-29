@@ -1,0 +1,37 @@
+{
+  "summary": "Gasthaus-Seiten mit Tischreservierung, Zahlungs-Monitoring und Betrugsschutz",
+  "todos": [
+    {
+      "id": 1,
+      "description": "Bestand analysieren (Anlage, Formulare, Edge Functions, Betreiberbereich)",
+      "files": [],
+      "status": "complete"
+    },
+    {
+      "id": 2,
+      "description": "Datenbank: Betriebsart, Öffnungszeiten, Reservierungen, Sperrliste, Schutzregeln",
+      "files": [],
+      "status": "complete"
+    },
+    {
+      "id": 3,
+      "description": "Edge Functions: Reservierung mit Verfügbarkeit + Betrugs-/Zahlungsmonitor",
+      "files": [],
+      "status": "complete"
+    },
+    {
+      "id": 4,
+      "description": "Gasthaus-Seite und Unternehmensbereich (Reservierungen, Öffnungszeiten)",
+      "files": [],
+      "status": "complete"
+    },
+    {
+      "id": 5,
+      "description": "Betreiberbereich: Zahlungsanbindungen, Auffälligkeiten, Sperrliste",
+      "files": [],
+      "status": "complete"
+    }
+  ],
+  "createdAt": "2026-11-27T23:35:43.446Z",
+  "updatedAt": "2026-11-27T23:50:41.999Z"
+}
